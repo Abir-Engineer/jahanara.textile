@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>About Us — Jahanara Textile | Bangladesh Apparel Sourcing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" />
+<style>
+:root {
+  --primary: #800020; --primary-dark: #5c0016; --dark: #222d35; --dark-footer: #1a2830;
+  --grey-bg: #f8f8f8; --white: #ffffff; --body-text: #555c63; --border: #ebebeb;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Rubik', sans-serif; font-size: 15px; line-height: 26px; color: var(--body-text); background: var(--white); }
+a { text-decoration: none; color: inherit; transition: all 0.3s ease; }
+.container { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+.btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 30px; font-size: 13px; font-weight: 600; text-transform: uppercase; cursor: pointer; transition: 0.3s; }
+.btn-primary { background: var(--primary); color: white; border: none; }
+.btn-primary:hover { background: var(--dark); }
+.eyebrow { font-size: 13px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--primary); margin-bottom: 12px; display: block; }
+.section-heading { font-size: 38px; font-weight: 500; color: var(--dark); margin-bottom: 20px; line-height: 1.25; }
+
+/* Header */
+#site-header { position: sticky; top: 0; z-index: 1000; background: white; box-shadow: 0 2px 15px rgba(0,0,0,0.06); }
+.header-inner { display: flex; align-items: center; justify-content: space-between; height: 80px; padding: 0 30px; }
+.site-logo { display: flex; align-items: center; gap: 12px; }
+.logo-mark { width: 42px; height: 42px; background: var(--primary); color: white; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 18px; }
+.logo-text strong { display: block; font-size: 17px; color: var(--dark); }
+.logo-text span { font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: var(--primary); font-weight: 600; }
+.primary-nav { display: flex; gap: 24px; }
+.primary-nav a { font-size: 13px; font-weight: 500; text-transform: uppercase; color: var(--dark); }
+.primary-nav a:hover, .primary-nav a.active { color: var(--primary); }
+
+/* Page Hero */
+.page-hero { background: var(--dark); color: white; padding: 90px 0 70px; text-align: center; position: relative; }
+.page-hero h1 { font-size: 42px; font-weight: 600; margin-bottom: 14px; }
+.page-hero p { color: rgba(255,255,255,0.7); max-width: 600px; margin: 0 auto; }
+
+/* Content sections */
+.about-section { padding: 90px 0; }
+.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+.about-img { width: 100%; border-radius: 4px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); object-fit: cover; height: 460px; }
+.pillars-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-top: 50px; }
+.pillar-card { background: var(--grey-bg); padding: 40px 30px; border-top: 3px solid var(--primary); }
+.pillar-card h3 { font-size: 20px; color: var(--dark); margin: 16px 0 10px; }
+
+/* Footer */
+footer { background: var(--dark-footer); color: rgba(255,255,255,0.6); padding: 70px 0 30px; }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr; gap: 40px; margin-bottom: 50px; }
+.footer-grid h4 { color: white; margin-bottom: 20px; font-size: 16px; }
+.footer-grid ul { list-style: none; }
+.footer-grid ul li { margin-bottom: 10px; }
+.footer-grid ul a:hover { color: white; }
+.footer-bottom { text-align: center; border-top: 1px solid rgba(255,255,255,0.08); padding-top: 25px; font-size: 13px; }
+
+@media(max-width: 850px) {
+  .about-grid, .pillars-grid, .footer-grid { grid-template-columns: 1fr; }
+  .primary-nav { display: none; }
+}
+</style>
+</head>
+<body>
+
+<header id="site-header">
+  <div class="header-inner container">
+    <a href="index.html" class="site-logo">
+      <div class="logo-mark">JT</div>
+      <div class="logo-text"><strong>Jahanara Textile</strong><span>Bangladesh Export</span></div>
+    </a>
+    <nav class="primary-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About Us</a>
+      <a href="services.html">Services & Capabilities</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+    <a href="contact.html#rfq" class="btn btn-primary">Start RFQ</a>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="container">
+    <span class="eyebrow" style="color:rgba(255,255,255,0.7)">Who We Are</span>
+    <h1>About Jahanara Textile</h1>
+    <p>Dhaka's leading virtual manufacturing and full-chain apparel sourcing partner connecting global fashion labels with Bangladesh's verified textile ecosystem.</p>
+  </div>
+</div>
+
+<section class="about-section">
+  <div class="container">
+    <div class="about-grid">
+      <div>
+        <span class="eyebrow">Our Mission & Approach</span>
+        <h2 class="section-heading">Transforming Apparel Sourcing with Direct Raw Material Control.</h2>
+        <p style="margin-bottom:18px;">Founded in Dhaka, Bangladesh, Jahanara Textile was built to solve the most painful challenges faced by global fashion brands, DTC labels, and boutique retailers: erratic quality, fragmented sub-vendors, rigid mega-MOQs, and communication delays.</p>
+        <p style="margin-bottom:24px;">Unlike conventional buying houses or agents who simply broker deals, we own and oversee the complete supply chain—from raw cotton selection, yarn spinning, circular knitting/weaving, to lab-dip color matching, precision cutting, sewing, and compliant export packing.</p>
+        <a href="contact.html" class="btn btn-primary">Work With Us</a>
+      </div>
+      <div>
+        <img class="about-img" src="https://images.unsplash.com/photo-1558618047-3b1b63c73d3b?w=800&q=80" alt="Jahanara Textile factory floor inspection">
+      </div>
+    </div>
+
+    <div class="pillars-grid">
+      <div class="pillar-card">
+        <i class="fas fa-layer-group" style="font-size:28px;color:var(--primary);"></i>
+        <h3>Full Traceability</h3>
+        <p>Direct yarn procurement guaranteeing exact GSM consistency, minimal shrinkage, and superior color-fastness.</p>
+      </div>
+      <div class="pillar-card">
+        <i class="fas fa-shield-alt" style="font-size:28px;color:var(--primary);"></i>
+        <h3>AQL 2.5 Compliance</h3>
+        <p>Pre-screened partner factories certified to BSCI, SEDEX, OEKO-TEX Standard 100, and GOTS standards.</p>
+      </div>
+      <div class="pillar-card">
+        <i class="fas fa-shipping-fast" style="font-size:28px;color:var(--primary);"></i>
+        <h3>Global Trade Ready</h3>
+        <p>Seamless FOB Chittagong/Dhaka, CIF, and DDP shipments to USA, Canada, UK, Europe, UAE, and Australia.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4 style="font-size:20px;color:white;">Jahanara Textile</h4>
+        <p>House 42, Road 7, Sector 11, Uttara, Dhaka 1230, Bangladesh.<br>Email: export@jahanaratextile.com<br>WhatsApp: +880 1700 000000</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Markets</h4>
+        <ul>
+          <li>USA & Canada</li>
+          <li>United Kingdom</li>
+          <li>Europe & Nordics</li>
+          <li>UAE & GCC</li>
+          <li>Australia</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Start an Inquiry</h4>
+        <p>Looking for a dedicated contract manufacturing partner?</p>
+        <a href="contact.html" class="btn btn-primary" style="margin-top:15px;padding:10px 20px;">Request Quote</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Jahanara Textile. All rights reserved. Dhaka, Bangladesh.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
