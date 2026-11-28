@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Projects & Export Portfolio — Jahanara Textile</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" />
+<style>
+:root {
+  --primary: #800020; --primary-dark: #5c0016; --dark: #222d35; --dark-footer: #1a2830;
+  --grey-bg: #f8f8f8; --white: #ffffff; --body-text: #555c63; --border: #ebebeb;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Rubik', sans-serif; font-size: 15px; line-height: 26px; color: var(--body-text); background: var(--white); }
+a { text-decoration: none; color: inherit; transition: all 0.3s ease; }
+.container { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+.btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 30px; font-size: 13px; font-weight: 600; text-transform: uppercase; cursor: pointer; transition: 0.3s; }
+.btn-primary { background: var(--primary); color: white; border: none; }
+.btn-primary:hover { background: var(--dark); }
+.eyebrow { font-size: 13px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--primary); margin-bottom: 12px; display: block; }
+.section-heading { font-size: 38px; font-weight: 500; color: var(--dark); margin-bottom: 20px; line-height: 1.25; }
+
+/* Header */
+#site-header { position: sticky; top: 0; z-index: 1000; background: white; box-shadow: 0 2px 15px rgba(0,0,0,0.06); }
+.header-inner { display: flex; align-items: center; justify-content: space-between; height: 80px; padding: 0 30px; }
+.site-logo { display: flex; align-items: center; gap: 12px; }
+.logo-mark { width: 42px; height: 42px; background: var(--primary); color: white; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 18px; }
+.logo-text strong { display: block; font-size: 17px; color: var(--dark); }
+.logo-text span { font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: var(--primary); font-weight: 600; }
+.primary-nav { display: flex; gap: 24px; }
+.primary-nav a { font-size: 13px; font-weight: 500; text-transform: uppercase; color: var(--dark); }
+.primary-nav a:hover, .primary-nav a.active { color: var(--primary); }
+
+/* Hero */
+.page-hero { background: var(--dark); color: white; padding: 90px 0 70px; text-align: center; }
+.page-hero h1 { font-size: 42px; font-weight: 600; margin-bottom: 14px; }
+.page-hero p { color: rgba(255,255,255,0.7); max-width: 650px; margin: 0 auto; }
+
+/* Projects Grid */
+.projects-section { padding: 90px 0; }
+.projects-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+.project-card { background: white; border: 1px solid var(--border); overflow: hidden; transition: 0.3s; }
+.project-card:hover { transform: translateY(-5px); box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
+.project-img { width: 100%; height: 260px; object-fit: cover; }
+.project-body { padding: 25px; }
+.project-cat { font-size: 11px; font-weight: 600; color: var(--primary); text-transform: uppercase; letter-spacing: 1px; }
+.project-body h3 { font-size: 20px; color: var(--dark); margin: 8px 0 12px; }
+.project-body p { font-size: 14px; color: var(--body-text); margin-bottom: 15px; }
+.project-spec { font-size: 12px; color: var(--dark); font-weight: 500; border-top: 1px solid var(--border); padding-top: 12px; }
+
+/* Footer */
+footer { background: var(--dark-footer); color: rgba(255,255,255,0.6); padding: 70px 0 30px; }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr; gap: 40px; margin-bottom: 50px; }
+.footer-grid h4 { color: white; margin-bottom: 20px; font-size: 16px; }
+.footer-grid ul { list-style: none; }
+.footer-grid ul li { margin-bottom: 10px; }
+.footer-grid ul a:hover { color: white; }
+.footer-bottom { text-align: center; border-top: 1px solid rgba(255,255,255,0.08); padding-top: 25px; font-size: 13px; }
+
+@media(max-width: 900px) {
+  .projects-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid { grid-template-columns: 1fr; }
+  .primary-nav { display: none; }
+}
+@media(max-width: 600px) {
+  .projects-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<header id="site-header">
+  <div class="header-inner container">
+    <a href="index.html" class="site-logo">
+      <div class="logo-mark">JT</div>
+      <div class="logo-text"><strong>Jahanara Textile</strong><span>Bangladesh Export</span></div>
+    </a>
+    <nav class="primary-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="services.html">Services & Capabilities</a>
+      <a href="projects.html" class="active">Projects</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+    <a href="contact.html#rfq" class="btn btn-primary">Start RFQ</a>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="container">
+    <span class="eyebrow" style="color:rgba(255,255,255,0.7)">Case Studies & Production Runs</span>
+    <h1>Global Export Portfolio</h1>
+    <p>A showcase of recent custom apparel programs delivered for clients in the US, Europe, Middle East, and Australia.</p>
+  </div>
+</div>
+
+<section class="projects-section">
+  <div class="container">
+    <div class="projects-grid">
+      <!-- Project 1 -->
+      <div class="project-card">
+        <img class="project-img" src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=800&q=80" alt="Heavyweight Hoodie Program">
+        <div class="project-body">
+          <span class="project-cat">Los Angeles, USA · Streetwear</span>
+          <h3>450 GSM Vintage Wash Hoodie Collection</h3>
+          <p>Custom loopback French Terry with targeted pigment dye, custom ribbed cuffs, and branded metal eyelets.</p>
+          <div class="project-spec">Quantity: 2,500 pcs | AQL 2.5 Passed | Air Freight DDP</div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card">
+        <img class="project-img" src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=800&q=80" alt="Organic Cotton Tees Program">
+        <div class="project-body">
+          <span class="project-cat">Berlin, Germany · Sustainable Label</span>
+          <h3>GOTS Organic Basics Replenishment</h3>
+          <p>Super-combed 180 GSM single jersey organic tees with eco-friendly water-based neck branding and zero plastic polybags.</p>
+          <div class="project-spec">Quantity: 6,000 pcs monthly | FOB Chittagong</div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card">
+        <img class="project-img" src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&q=80" alt="Seamless activewear program">
+        <div class="project-body">
+          <span class="project-cat">Dubai, UAE · Fitness Brand</span>
+          <h3>Seamless 4-Way Stretch Performance Sets</h3>
+          <p>Antimicrobial moisture-wicking poly-elastane gym wear with flatlock stitching and reflective heat transfer logos.</p>
+          <div class="project-spec">Quantity: 3,200 sets | Fast Sea/Air 28 Days</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4 style="font-size:20px;color:white;">Jahanara Textile</h4>
+        <p>House 42, Road 7, Sector 11, Uttara, Dhaka 1230, Bangladesh.<br>Email: export@jahanaratextile.com<br>WhatsApp: +880 1700 000000</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Compliance</h4>
+        <ul>
+          <li>BSCI Audit Ready</li>
+          <li>SEDEX Registered</li>
+          <li>OEKO-TEX 100</li>
+          <li>GOTS Organic</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Have a Tech Pack?</h4>
+        <p>Send your designs for rapid sampling in 7-14 days.</p>
+        <a href="contact.html" class="btn btn-primary" style="margin-top:15px;padding:10px 20px;">Send Tech Pack</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Jahanara Textile. All rights reserved. Dhaka, Bangladesh.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
