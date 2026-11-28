@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Services & Capabilities — Jahanara Textile</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" />
+<style>
+:root {
+  --primary: #800020; --primary-dark: #5c0016; --dark: #222d35; --dark-footer: #1a2830;
+  --grey-bg: #f8f8f8; --white: #ffffff; --body-text: #555c63; --border: #ebebeb;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Rubik', sans-serif; font-size: 15px; line-height: 26px; color: var(--body-text); background: var(--white); }
+a { text-decoration: none; color: inherit; transition: all 0.3s ease; }
+.container { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+.btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 30px; font-size: 13px; font-weight: 600; text-transform: uppercase; cursor: pointer; transition: 0.3s; }
+.btn-primary { background: var(--primary); color: white; border: none; }
+.btn-primary:hover { background: var(--dark); }
+.eyebrow { font-size: 13px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--primary); margin-bottom: 12px; display: block; }
+.section-heading { font-size: 38px; font-weight: 500; color: var(--dark); margin-bottom: 20px; line-height: 1.25; }
+
+/* Header */
+#site-header { position: sticky; top: 0; z-index: 1000; background: white; box-shadow: 0 2px 15px rgba(0,0,0,0.06); }
+.header-inner { display: flex; align-items: center; justify-content: space-between; height: 80px; padding: 0 30px; }
+.site-logo { display: flex; align-items: center; gap: 12px; }
+.logo-mark { width: 42px; height: 42px; background: var(--primary); color: white; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 18px; }
+.logo-text strong { display: block; font-size: 17px; color: var(--dark); }
+.logo-text span { font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: var(--primary); font-weight: 600; }
+.primary-nav { display: flex; gap: 24px; }
+.primary-nav a { font-size: 13px; font-weight: 500; text-transform: uppercase; color: var(--dark); }
+.primary-nav a:hover, .primary-nav a.active { color: var(--primary); }
+
+/* Hero */
+.page-hero { background: var(--dark); color: white; padding: 90px 0 70px; text-align: center; }
+.page-hero h1 { font-size: 42px; font-weight: 600; margin-bottom: 14px; }
+.page-hero p { color: rgba(255,255,255,0.7); max-width: 650px; margin: 0 auto; }
+
+/* Services List */
+.services-section { padding: 90px 0; }
+.service-row { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; margin-bottom: 70px; }
+.service-row.reverse { direction: rtl; }
+.service-row.reverse > div { direction: ltr; }
+.service-img { width: 100%; height: 380px; object-fit: cover; border-radius: 4px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
+.service-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0; }
+.tag { background: var(--grey-bg); padding: 5px 12px; font-size: 12px; font-weight: 500; border: 1px solid var(--border); }
+
+/* Footer */
+footer { background: var(--dark-footer); color: rgba(255,255,255,0.6); padding: 70px 0 30px; }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr; gap: 40px; margin-bottom: 50px; }
+.footer-grid h4 { color: white; margin-bottom: 20px; font-size: 16px; }
+.footer-grid ul { list-style: none; }
+.footer-grid ul li { margin-bottom: 10px; }
+.footer-grid ul a:hover { color: white; }
+.footer-bottom { text-align: center; border-top: 1px solid rgba(255,255,255,0.08); padding-top: 25px; font-size: 13px; }
+
+@media(max-width: 850px) {
+  .service-row { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .primary-nav { display: none; }
+}
+</style>
+</head>
+<body>
+
+<header id="site-header">
+  <div class="header-inner container">
+    <a href="index.html" class="site-logo">
+      <div class="logo-mark">JT</div>
+      <div class="logo-text"><strong>Jahanara Textile</strong><span>Bangladesh Export</span></div>
+    </a>
+    <nav class="primary-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="services.html" class="active">Services & Capabilities</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+    <a href="contact.html#rfq" class="btn btn-primary">Start RFQ</a>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="container">
+    <span class="eyebrow" style="color:rgba(255,255,255,0.7)">End-to-End Solutions</span>
+    <h1>Apparel Sourcing & Manufacturing Services</h1>
+    <p>From custom fabric knitting to high-end streetwear garment washing, explore our full spectrum of specialized manufacturing solutions.</p>
+  </div>
+</div>
+
+<section class="services-section">
+  <div class="container">
+    <!-- Row 1 -->
+    <div class="service-row">
+      <div>
+        <span class="eyebrow">Service 01</span>
+        <h2 class="section-heading">Streetwear & Heavyweight Knitwear</h2>
+        <p>Engineered for high-end fashion and DTC streetwear brands. We produce custom French Terry, brushed fleece, and heavy single jersey garments with custom vintage washes and acid dips.</p>
+        <div class="service-tags">
+          <span class="tag">240 - 500 GSM</span>
+          <span class="tag">Custom Enzyme Wash</span>
+          <span class="tag">Oversized Fits</span>
+          <span class="tag">Screen & Puff Print</span>
+        </div>
+        <p><strong>MOQ:</strong> 300 - 500 pcs per style | <strong>Lead Time:</strong> 45 - 60 days</p>
+      </div>
+      <div>
+        <img class="service-img" src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800&q=80" alt="Streetwear production">
+      </div>
+    </div>
+
+    <!-- Row 2 -->
+    <div class="service-row reverse">
+      <div>
+        <span class="eyebrow">Service 02</span>
+        <h2 class="section-heading">Everyday Essentials & Recurring Programs</h2>
+        <p>Structured replenishments for Pima cotton tees, pique polos, henleys, and lounge basics. Designed for high volume, zero-defect margins, and rolling monthly production capacity slots.</p>
+        <div class="service-tags">
+          <span class="tag">160 - 220 GSM</span>
+          <span class="tag">Pima & Organic Cotton</span>
+          <span class="tag">Color Fastness 4.5+</span>
+          <span class="tag">GOTS Certified</span>
+        </div>
+        <p><strong>MOQ:</strong> 500 - 1,000 pcs per style | <strong>Lead Time:</strong> 35 - 50 days</p>
+      </div>
+      <div>
+        <img class="service-img" src="https://images.unsplash.com/photo-1562157873-818bc0726f68?w=800&q=80" alt="Essentials basics manufacturing">
+      </div>
+    </div>
+
+    <!-- Row 3 -->
+    <div class="service-row">
+      <div>
+        <span class="eyebrow">Service 03</span>
+        <h2 class="section-heading">Woven, Chino & Denim Apparel</h2>
+        <p>Precision tailoring for heavy twill cargos, flannel overshirts, workwear jackets, and premium washed denim jeans. Fabric tested for tensile strength and tear resistance.</p>
+        <div class="service-tags">
+          <span class="tag">Twill & Flannel</span>
+          <span class="tag">Rigid & Stretch Denim</span>
+          <span class="tag">Custom Hardware</span>
+          <span class="tag">Multi-Pocket Construction</span>
+        </div>
+        <p><strong>MOQ:</strong> 500 - 1,500 pcs per style | <strong>Lead Time:</strong> 50 - 70 days</p>
+      </div>
+      <div>
+        <img class="service-img" src="https://images.unsplash.com/photo-1594938298603-c8148c4b4e0b?w=800&q=80" alt="Woven casualwear">
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4 style="font-size:20px;color:white;">Jahanara Textile</h4>
+        <p>House 42, Road 7, Sector 11, Uttara, Dhaka 1230, Bangladesh.<br>Email: export@jahanaratextile.com<br>WhatsApp: +880 1700 000000</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Capabilities</h4>
+        <ul>
+          <li>Streetwear & Knitwear</li>
+          <li>Basic Essentials</li>
+          <li>Woven & Denim</li>
+          <li>Private Labeling</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Inquiries</h4>
+        <p>Ready to start tech pack sampling or bulk manufacturing?</p>
+        <a href="contact.html" class="btn btn-primary" style="margin-top:15px;padding:10px 20px;">Contact Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Jahanara Textile. All rights reserved. Dhaka, Bangladesh.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
